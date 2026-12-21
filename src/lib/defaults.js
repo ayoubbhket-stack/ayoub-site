@@ -19,7 +19,7 @@ export const DEFAULT_CONTENT = {
     whatsapp: '201555227040', // international format, digits only
     phoneDisplay: '01555227040',
     email: 'ayoubbhket@gmail.com',
-    facebookUrl: 'https://www.facebook.com/RealEstate1907',
+    facebookUrl: 'https://www.facebook.com/marketingmindset7',
     facebookLabel: 'Ayoub — Marketing Mindset',
   },
   hero: {
