@@ -103,7 +103,7 @@ section{padding-block:clamp(70px,10vw,150px);position:relative}
 @media (max-width:820px){.about{grid-template-columns:1fr}.photo{max-width:100%}}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--line)}
 .stat{padding:34px 24px 34px 0;border-inline-end:1px solid var(--line);display:grid;gap:10px}
 .stat:last-child{border-inline-end:0}
 .stat+.stat{padding-inline-start:24px}
